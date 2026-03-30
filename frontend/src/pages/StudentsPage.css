@@ -1,0 +1,117 @@
+.students-page {
+  min-height: 100vh;
+  padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 3rem;
+  box-sizing: border-box;
+  background: #faf8f8;
+}
+
+.students-page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.students-page-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a0a0a;
+  letter-spacing: 0.02em;
+}
+
+.students-page-desc {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  color: #57534e;
+  max-width: 36rem;
+}
+
+.students-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.students-refresh {
+  background: #171717;
+  color: #fef2f2;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.students-refresh:hover {
+  background: #450a0a;
+}
+
+.students-back {
+  color: #991b1b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.students-back:hover {
+  text-decoration: underline;
+}
+
+.students-status {
+  margin: 0 0 1rem;
+  color: #44403c;
+  font-size: 0.95rem;
+}
+
+.students-status--error {
+  color: #b91c1c;
+}
+
+.students-table-wrap {
+  overflow-x: auto;
+  border-radius: 0.65rem;
+  border: 1px solid #e7d5d5;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.students-table th,
+.students-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f5e5e5;
+}
+
+.students-table th {
+  background: linear-gradient(180deg, #fef2f2 0%, #fcefef 100%);
+  color: #450a0a;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.students-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.students-table tbody tr:hover td {
+  background: #fffbfb;
+}
+
+.students-table-meta {
+  color: #78716c;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
